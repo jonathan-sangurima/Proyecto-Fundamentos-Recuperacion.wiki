@@ -2,7 +2,7 @@ Inicio
 
          Habitacion[300], Reserva[300], habitaciones[300]
 
-         nombre, ubicaciones, tipo, cancelacion, cedula (x(60) [{A-Z} {a-z} {BS})
+         nombre, ubicaciones, tipo, cancelacion, cedula,nombreH (x(60) [{A-Z} {a-z} {BS})
 
          i, habitaciones, numhab, capacidad, option, dia, mes, año, numerohab, numdias,  cancelacionced, i [0-n]
 
@@ -13,9 +13,13 @@ Inicio
          habitaciones<--o, numhab<--0, capacidad<--o, option<--o, dia<--o, mes<--o, anio<--0, numerohab<--o,   
          numdias<--o,  cancelacionced<--o, coste<--o
 
+         << "Introduce el nombre del hotel"
+         >> nombreH
          << "Introduce el número de habitaciones del hotel"
-         >>numerohab
+         >> numerohab
+
          Habitacion[]<-Habitacion[numerohab]
+
          Para (i<-0, i<numerohab, i++) Hacer
 	         actual<-i+1
 	         << "Habitación “ ,+actual
@@ -23,39 +27,44 @@ Inicio
 	         << "Introduce la ubicación de la habitación: "
 	         >>ubicacion
 	
-	<< "Introduce el tipo de la habitación: "
-	>>tipo
+	         << "Introduce el tipo de la habitación: "
+	         >>tipo
 	
-	<< "Introduce el costo de la habitación: "
-	>>costo
+	         << "Introduce el costo de la habitación: "
+	         >>costo
 	
-	<< "Introduce la capacidad de la habitación: "
-	>>capacidad
+	         << "Introduce la capacidad de la habitación: "
+	         >>capacidad
 	
-	hab(i+1, ubicacion, tipo, costo, capacidad)
+	         hab(i+1, ubicacion, tipo, costo, capacidad)
 	
-FinPara
+         FinPara
 
-Hotel("N&H", numerohab, habitaciones)
+        Hotel("N&H", numerohab, habitaciones)
 
-salir=Falso
-Mientras (salir==falso) Hacer
-	<< " "
-	<< "SISTEMA DE RESERVACION DE HOTELES"
-	<< "***************************************************"
-	<< "Menú: "
-	<< "1. Mostrar registro de Habitaciones"
-	<< "2. Reservación de Habitaciones"
-	<< "3. Liberación de Habitaciones"
-	<< "4. Reporte Habitaciones reservadas y libres"
-	<< "5. SALIR"
-	<< "***************************************************"
+        salir=Falso
+
+        Mientras (salir==falso) Hacer
+
+	        << " "
+	        << "SISTEMA DE RESERVACION DEL HOTEL:", + nombreH
+	        << "***************************************************"
+	        << "Menú: "
+	        << "1. Mostrar registro de Habitaciones"
+	        << "2. Reservación de Habitaciones"
+	        << "3. Liberación de Habitaciones"
+	        << "4. Reporte Habitaciones reservadas y libres"
+	        << "5. SALIR"
+	        << "***************************************************"
 	
-	>> opcion
-	Según (opcion) Hacer
-		1:
+	        >> opcion
+
+	        Según (opcion) Hacer
+
+		      1:
 			registroHabitaciones()
-		2:
+
+		      2:
 			<< "Introduce el nombre del cliente"
 			>>nombre
 			
