@@ -65,9 +65,11 @@
 	        Según (opcion) Hacer
 
 		      1:
+
 			registroHabitaciones()
 
 		      2:
+
 			<< "Introduce el nombre del cliente"
 			>>nombre
 			
@@ -76,6 +78,7 @@
 			
 			<< "Introduce la capacidad de la habitación"
 			>>capacidad
+
 			<< "Introduce la fecha (día-mes-año"
 			>>dia
 			>>mes
@@ -103,6 +106,7 @@
 			FinSi
 
 		      3:
+
 			<< "Introduzca el nombre del cliente"
 			>>cancelacion
 			
