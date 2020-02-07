@@ -15,6 +15,7 @@
 
          << "Introduce el nombre del hotel"
          >> nombreH
+
          << "Introduce el número de habitaciones del hotel"
          >> numerohab
 
