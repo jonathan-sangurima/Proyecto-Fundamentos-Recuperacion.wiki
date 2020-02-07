@@ -1,12 +1,12 @@
 **Inicio **
 
-         Habitacion[], Reserva[], habitaciones[], i[o-n]
-
-         nombre, ubicaciones, tipo, cancelacion, cedula,nombreH (x(60) [{A-Z} {a-z} {BS})
+         nombre, ubicaciones, tipo, cancelacion, cedula,nombreH (x(60) [{A-Z} {a-z})
 
          i, habitaciones, numhab, capacidad, option, dia, mes, año, numerohab, numdias,  cancelacionced, i [0-n]
 
          coste, d[0-n]
+
+         Habitacion[], Reserva[], habitaciones[], i[o-n]
 
          (ocupada, salir (L))
 
