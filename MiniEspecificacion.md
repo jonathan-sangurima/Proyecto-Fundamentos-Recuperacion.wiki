@@ -1,9 +1,15 @@
 Inicio 
+
          Habitacion[300], Reserva[300], habitaciones[300]
+
          nombre, ubicaciones, tipo, cancelacion, cedula (x(60) [{A-Z} {a-z} {BS})
+
          i, habitaciones, numhab, capacidad, option, dia, mes, año, numerohab, numdias,  cancelacionced, i [0-n]
+
          coste, d[0-n]
+
          (ocupada, salir (L))
+
          habitaciones<--o, numhab<--0, capacidad<--o, option<--o, dia<--o, mes<--o, anio<--0, numerohab<--o,   
          numdias<--o,  cancelacionced<--o, coste<--o
 
