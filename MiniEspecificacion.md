@@ -21,7 +21,9 @@
          Habitacion[]<-Habitacion[numerohab]
 
          Para (i<-0, i<numerohab, i++) Hacer
+
 	         actual<-i+1
+
 	         << "Habitación “ ,+actual
 	
 	         << "Introduce la ubicación de la habitación: "
