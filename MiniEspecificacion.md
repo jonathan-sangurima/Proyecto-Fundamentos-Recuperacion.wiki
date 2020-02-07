@@ -1,4 +1,4 @@
-Inicio 
+**Inicio **
 
          Habitacion[300], Reserva[300], habitaciones[300]
 
@@ -96,6 +96,7 @@ Inicio
 					<< "No se pudo realizar la reserva"
 
 				FinSi
+
 			FinSi
 
 		      3:
@@ -120,17 +121,22 @@ Inicio
 			FinSi
 
 		      4:
+
 			reporteHabitaciones()
+
 		      5:
+
 			salir<-verdadero
 
 		      De Otro Modo:
 
 			<< "Opción no válida"
+
 	        FinSegun
+
         FinMientras
 
-Fin
+**Fin**
 
 **Función reportehabitaciones ( )**
 
