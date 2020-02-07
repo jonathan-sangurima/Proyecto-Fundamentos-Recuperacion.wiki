@@ -51,14 +51,15 @@
 
 	        << " "
 	        << "SISTEMA DE RESERVACION DEL HOTEL:", + nombreH
-	        << "***************************************************"
+	        << "___________________________________________________"
+                << " "
 	        << "Menú: "
 	        << "1. Mostrar registro de Habitaciones"
 	        << "2. Reservación de Habitaciones"
 	        << "3. Liberación de Habitaciones"
 	        << "4. Reporte Habitaciones reservadas y libres"
 	        << "5. SALIR"
-	        << "***************************************************"
+	        << "___________________________________________________"
 	
 	        >> opcion
 
