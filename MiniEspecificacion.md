@@ -131,3 +131,166 @@ Inicio
         FinMientras
 
 Fin
+
+**Función reportehabitaciones ( )**
+
+         << "habitaciones reservadas"
+
+         << "num, tipo, capacidad, coste, ubicacion, reserva"
+
+         << " "
+
+          Para (i<-0, i<habitaciones, i++) Hacer
+
+	          Si (ocupada==verdadero) Entonces
+
+		          Si (capcacidad==1) Entonces
+
+			        personas<-"persona"
+
+		         Sino
+
+			         personas<-"personas"
+
+		         FinSi
+
+		         << +num, +tipo, +capacidad, +coste, +ubicacion, +reserva
+
+		         << " "
+
+	         FinSi
+
+          FinPara
+
+         << "habitaciones libres"
+
+         << "num, tipo, capacidad, coste, ubicacion"
+
+         << "" 
+
+         Para (i<-0, i<habitaciones, i++) Hacer
+
+	         Si (ocupada==verdadero) Entonces
+
+		         Si (capcacidad==1) Entonces
+
+			         personas<-"persona"
+
+		         Sino
+
+			         personas<-"personas"
+
+		         FinSi
+
+		        << +num, +tipo, +capacidad, +coste, +ubicacion, +reserva
+
+		        << ""
+
+	         FinSi
+         FinPara
+
+**FinFuncion**
+
+**Función Verdadero <-cancelarreserva ( nombre, cedula, numdias )**
+
+        i<-0
+
+         buscando<-Falso
+
+         Mientras (i<habitaciones&&buscando==Falso) Hacer
+
+	         Si (reservas<>null&&resevas==nombre&&reservas==cedula) Entonces
+
+		         buscando<-Verdadero
+
+	         FinSi
+
+	        i<-i+1
+
+         FinMientras
+
+         reservas[300], reg_habitaciones[300]
+
+         Si (buscando==verdadero) Entonces
+
+	        reservas[i-1]<-null
+
+	        ocupada<-Falso
+
+	        reg_habitaciones[i-1]<-ocupada
+
+	        total<-coste*numdias
+
+	        << "total adeudado: " ,+total
+
+         FinSi
+
+**FinFuncion**
+
+**Función Reserv (nombre, cedula, habtiacion )**
+
+        cliente<-nombre
+
+        cedula<-cedula
+
+        habitacion<-habitacion
+
+        fecha<-fecha
+
+**FinFuncion**
+
+**Función hotel (nombre, numhab, habitacions)**
+
+         habitaciones<-numhab
+
+         nombre<-nombre
+
+         reg_habitaciones<-habitacions
+
+         reserva<-numhab
+
+**FinFuncion**
+
+**Función hab ( numero, ubicacion, tipo, coste, capacidad )**
+
+        numero <- numero
+
+        capacidad <- capacidad
+
+        coste <- coste
+
+        tipo <- tipo
+
+        ubicacion <- ubicacion
+
+**FinFuncion**
+
+**Función registroHabitaciones ( )**
+
+        << "num, tipo, capacidad, coste, ubicacion, ocupada"
+
+        << ""
+
+         Para (i<-0, i<habitaciones, i++) Hacer
+
+	          Si (ocupada==verdadero) Entonces
+
+		       Si (capcacidad==1) Entonces
+
+			        personas<-"persona"
+
+		        Sino
+
+			        personas<-"personas"
+
+		        FinSi
+
+		         << +num, +tipo, +capacidad, +coste, +ubicacion, +reserva
+
+		         << ""
+
+	         FinSi
+
+         FinPara
+
+**FinFuncion**
