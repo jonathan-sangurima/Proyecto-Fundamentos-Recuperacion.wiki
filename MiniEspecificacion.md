@@ -1,6 +1,6 @@
 **Inicio **
 
-         Habitacion[300], Reserva[300], habitaciones[300]
+         Habitacion[], Reserva[], habitaciones[], i[o-n]
 
          nombre, ubicaciones, tipo, cancelacion, cedula,nombreH (x(60) [{A-Z} {a-z} {BS})
 
